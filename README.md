@@ -864,3 +864,9 @@ Potential next steps include:
 - Pandas: https://pandas.pydata.org/
 - NumPy: https://numpy.org/
 - Jupyter: https://jupyter.org/
+
+---
+## Mohamed Mostafa Nasr
+Electronics & Communications Engineering student working across Analog IC Design, Verilog/RTL, DSP, Embedded/IoT, and AI.
+- GitHub: [github.com/MMNT-ai](https://github.com/MMNT-ai)
+- LinkedIn: [linkedin.com/in/mohamed-mostafa-0b732234a](https://www.linkedin.com/in/mohamed-mostafa-0b732234a)
